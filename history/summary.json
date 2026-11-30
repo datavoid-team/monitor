@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.datavoid.in.ico",
     "slug": "home",
     "status": "down",
-    "uptime": "90.63%",
+    "uptime": "90.62%",
     "uptimeDay": "49.32%",
-    "uptimeWeek": "73.94%",
-    "uptimeMonth": "76.39%",
-    "uptimeYear": "89.03%",
+    "uptimeWeek": "73.29%",
+    "uptimeMonth": "76.24%",
+    "uptimeYear": "89.02%",
     "time": 328,
     "timeDay": 314,
     "timeWeek": 354,
@@ -115,7 +115,7 @@
       "2026-11-27": 1010,
       "2026-11-29": 1076,
       "2026-11-28": 221,
-      "2026-11-30": 5
+      "2026-11-30": 71
     }
   },
   {
@@ -125,9 +125,9 @@
     "slug": "blog",
     "status": "up",
     "uptime": "94.66%",
-    "uptimeDay": "49.67%",
+    "uptimeDay": "54.25%",
     "uptimeWeek": "73.55%",
-    "uptimeMonth": "78.54%",
+    "uptimeMonth": "78.69%",
     "uptimeYear": "93.75%",
     "time": 385,
     "timeDay": 296,
@@ -290,7 +290,7 @@
     "slug": "hosting-service",
     "status": "up",
     "uptime": "95.20%",
-    "uptimeDay": "49.67%",
+    "uptimeDay": "54.25%",
     "uptimeWeek": "81.39%",
     "uptimeMonth": "79.78%",
     "uptimeYear": "94.38%",
@@ -394,11 +394,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/help.datavoid.in.ico",
     "slug": "help-desk",
     "status": "down",
-    "uptime": "94.73%",
+    "uptime": "94.72%",
     "uptimeDay": "49.36%",
-    "uptimeWeek": "58.29%",
-    "uptimeMonth": "74.32%",
-    "uptimeYear": "93.83%",
+    "uptimeWeek": "57.63%",
+    "uptimeMonth": "74.17%",
+    "uptimeYear": "93.82%",
     "time": 340,
     "timeDay": 435,
     "timeWeek": 409,
@@ -483,7 +483,7 @@
       "2026-11-26": 207,
       "2026-11-28": 915,
       "2026-11-29": 1078,
-      "2026-11-30": 3
+      "2026-11-30": 69
     }
   },
   {
@@ -492,11 +492,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/scamcheck.datavoid.in.ico",
     "slug": "scam-checker",
     "status": "down",
-    "uptime": "94.79%",
+    "uptime": "94.77%",
     "uptimeDay": "49.37%",
-    "uptimeWeek": "68.30%",
-    "uptimeMonth": "76.01%",
-    "uptimeYear": "93.89%",
+    "uptimeWeek": "67.65%",
+    "uptimeMonth": "75.86%",
+    "uptimeYear": "93.88%",
     "time": 321,
     "timeDay": 299,
     "timeWeek": 330,
@@ -576,7 +576,7 @@
       "2026-11-26": 207,
       "2026-11-29": 1078,
       "2026-11-28": 702,
-      "2026-11-30": 3
+      "2026-11-30": 69
     }
   },
   {
@@ -586,7 +586,7 @@
     "slug": "affiliate-login",
     "status": "up",
     "uptime": "94.60%",
-    "uptimeDay": "49.57%",
+    "uptimeDay": "54.15%",
     "uptimeWeek": "73.25%",
     "uptimeMonth": "77.62%",
     "uptimeYear": "93.68%",

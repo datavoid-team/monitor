@@ -1,7 +1,7 @@
 url: https://scamcheck.datavoid.in
-status: up
-code: 200
-responseTime: 204
-lastUpdated: 2026-12-04T11:28:07.021Z
+status: down
+code: 429
+responseTime: 318
+lastUpdated: 2026-12-05T03:43:01.271Z
 startTime: 2025-09-28T21:29:57.790Z
 generator: Upptime <https://github.com/upptime/upptime>

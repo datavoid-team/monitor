@@ -222,11 +222,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/cloud.datavoid.in.ico",
     "slug": "cloud",
     "status": "down",
-    "uptime": "97.14%",
-    "uptimeDay": "97.03%",
-    "uptimeWeek": "99.58%",
-    "uptimeMonth": "98.76%",
-    "uptimeYear": "97.14%",
+    "uptime": "97.12%",
+    "uptimeDay": "92.56%",
+    "uptimeWeek": "98.94%",
+    "uptimeMonth": "98.62%",
+    "uptimeYear": "97.12%",
     "time": 1958,
     "timeDay": 0,
     "timeWeek": 5936,
@@ -285,7 +285,7 @@
       "2026-11-01": 425,
       "2026-11-07": 305,
       "2026-11-20": 499,
-      "2026-12-12": 43
+      "2026-12-12": 107
     }
   },
   {
@@ -600,7 +600,7 @@
     "status": "up",
     "uptime": "94.49%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "87.08%",
+    "uptimeWeek": "87.72%",
     "uptimeMonth": "80.55%",
     "uptimeYear": "93.37%",
     "time": 340,
@@ -689,11 +689,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/events.datavoid.in.ico",
     "slug": "data-void-events",
     "status": "down",
-    "uptime": "98.45%",
-    "uptimeDay": "97.45%",
-    "uptimeWeek": "99.64%",
-    "uptimeMonth": "98.79%",
-    "uptimeYear": "98.14%",
+    "uptime": "98.44%",
+    "uptimeDay": "92.99%",
+    "uptimeWeek": "99.00%",
+    "uptimeMonth": "98.64%",
+    "uptimeYear": "98.12%",
     "time": 1444,
     "timeDay": 0,
     "timeWeek": 1452,
@@ -750,7 +750,7 @@
       "2026-11-01": 420,
       "2026-11-07": 300,
       "2026-11-20": 495,
-      "2026-12-12": 37
+      "2026-12-12": 101
     }
   },
   {
@@ -759,11 +759,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/search.datavoid.in.ico",
     "slug": "data-void-search",
     "status": "down",
-    "uptime": "98.23%",
-    "uptimeDay": "97.78%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "98.81%",
-    "uptimeYear": "97.87%",
+    "uptime": "98.22%",
+    "uptimeDay": "93.33%",
+    "uptimeWeek": "99.05%",
+    "uptimeMonth": "98.66%",
+    "uptimeYear": "97.85%",
     "time": 1700,
     "timeDay": 0,
     "timeWeek": 1122,
@@ -821,7 +821,7 @@
       "2026-11-01": 415,
       "2026-11-07": 295,
       "2026-11-20": 491,
-      "2026-12-12": 32
+      "2026-12-12": 96
     }
   },
   {
@@ -830,11 +830,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/editor.datavoid.in.ico",
     "slug": "data-void-editor",
     "status": "down",
-    "uptime": "98.60%",
-    "uptimeDay": "98.12%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "98.83%",
-    "uptimeYear": "98.31%",
+    "uptime": "98.59%",
+    "uptimeDay": "93.66%",
+    "uptimeWeek": "99.09%",
+    "uptimeMonth": "98.68%",
+    "uptimeYear": "98.30%",
     "time": 816,
     "timeDay": 0,
     "timeWeek": 948,
@@ -889,7 +889,7 @@
       "2026-11-01": 411,
       "2026-11-07": 290,
       "2026-11-20": 486,
-      "2026-12-12": 27
+      "2026-12-12": 91
     }
   },
   {
@@ -986,11 +986,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/forms.datavoid.in.ico",
     "slug": "data-void-forms",
     "status": "down",
-    "uptime": "98.53%",
-    "uptimeDay": "98.44%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "98.85%",
-    "uptimeYear": "98.24%",
+    "uptime": "98.52%",
+    "uptimeDay": "93.99%",
+    "uptimeWeek": "99.14%",
+    "uptimeMonth": "98.70%",
+    "uptimeYear": "98.22%",
     "time": 907,
     "timeDay": 0,
     "timeWeek": 1063,
@@ -1044,7 +1044,7 @@
       "2026-11-01": 406,
       "2026-11-07": 286,
       "2026-11-20": 482,
-      "2026-12-12": 22
+      "2026-12-12": 87
     }
   },
   {
@@ -1089,11 +1089,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/chat.datavoid.in.ico",
     "slug": "chat",
     "status": "down",
-    "uptime": "98.71%",
-    "uptimeDay": "98.88%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "98.87%",
-    "uptimeYear": "98.45%",
+    "uptime": "98.70%",
+    "uptimeDay": "94.42%",
+    "uptimeWeek": "99.20%",
+    "uptimeMonth": "98.73%",
+    "uptimeYear": "98.44%",
     "time": 1179,
     "timeDay": 0,
     "timeWeek": 1213,
@@ -1146,7 +1146,7 @@
       "2026-11-01": 401,
       "2026-11-07": 281,
       "2026-11-20": 478,
-      "2026-12-12": 16
+      "2026-12-12": 80
     }
   },
   {
@@ -1155,11 +1155,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/analyzer.datavoid.in.ico",
     "slug": "url-analyzer",
     "status": "down",
-    "uptime": "98.53%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "99.89%",
-    "uptimeMonth": "98.89%",
-    "uptimeYear": "98.23%",
+    "uptime": "98.52%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "98.74%",
+    "uptimeYear": "98.21%",
     "time": 969,
     "timeDay": 0,
     "timeWeek": 381,
@@ -1215,7 +1215,7 @@
       "2026-11-01": 396,
       "2026-11-07": 276,
       "2026-11-20": 475,
-      "2026-12-12": 11
+      "2026-12-12": 76
     }
   },
   {
@@ -1348,11 +1348,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/type.datavoid.in.ico",
     "slug": "typer-dash",
     "status": "down",
-    "uptime": "97.20%",
-    "uptimeDay": "99.54%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "98.91%",
-    "uptimeYear": "97.20%",
+    "uptime": "97.19%",
+    "uptimeDay": "95.10%",
+    "uptimeWeek": "99.30%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "97.19%",
     "time": 805,
     "timeDay": 0,
     "timeWeek": 420,
@@ -1425,7 +1425,7 @@
       "2026-11-01": 391,
       "2026-11-07": 271,
       "2026-11-20": 470,
-      "2026-12-12": 7
+      "2026-12-12": 71
     }
   },
   {
@@ -1434,11 +1434,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/scan.datavoid.in.ico",
     "slug": "scan",
     "status": "down",
-    "uptime": "97.18%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "97.18%",
+    "uptime": "97.17%",
+    "uptimeDay": "95.43%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "98.79%",
+    "uptimeYear": "97.17%",
     "time": 747,
     "timeDay": 0,
     "timeWeek": 367,
@@ -1512,7 +1512,7 @@
       "2026-11-01": 386,
       "2026-11-07": 267,
       "2026-11-20": 466,
-      "2026-12-12": 2
+      "2026-12-12": 66
     }
   }
 ]

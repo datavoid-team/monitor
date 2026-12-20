@@ -1,7 +1,7 @@
 url: https://server.datavoid.in
-status: up
-code: 200
-responseTime: 155
-lastUpdated: 2026-12-20T14:41:55.316Z
+status: down
+code: 429
+responseTime: 609
+lastUpdated: 2026-12-20T22:07:42.957Z
 startTime: 2025-09-28T21:29:24.819Z
 generator: Upptime <https://github.com/upptime/upptime>

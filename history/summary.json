@@ -8,7 +8,7 @@
     "uptime": "90.34%",
     "uptimeDay": "49.33%",
     "uptimeWeek": "80.01%",
-    "uptimeMonth": "81.84%",
+    "uptimeMonth": "81.88%",
     "uptimeYear": "88.09%",
     "time": 328,
     "timeDay": 228,
@@ -126,16 +126,16 @@
     "url": "https://blog.datavoid.in",
     "icon": "https://icons.duckduckgo.com/ip3/blog.datavoid.in.ico",
     "slug": "blog",
-    "status": "down",
+    "status": "up",
     "uptime": "94.63%",
-    "uptimeDay": "49.00%",
-    "uptimeWeek": "80.93%",
-    "uptimeMonth": "85.85%",
-    "uptimeYear": "93.38%",
+    "uptimeDay": "48.26%",
+    "uptimeWeek": "80.82%",
+    "uptimeMonth": "85.83%",
+    "uptimeYear": "93.37%",
     "time": 382,
-    "timeDay": 361,
-    "timeWeek": 330,
-    "timeMonth": 339,
+    "timeDay": 354,
+    "timeWeek": 329,
+    "timeMonth": 338,
     "timeYear": 348,
     "dailyMinutesDown": {
       "2026-08-12": 1218,
@@ -217,7 +217,7 @@
       "2026-12-20": 747,
       "2026-12-21": 441,
       "2026-12-22": 729,
-      "2026-12-23": 5
+      "2026-12-23": 16
     }
   },
   {
@@ -300,15 +300,15 @@
     "url": "https://server.datavoid.in",
     "icon": "https://icons.duckduckgo.com/ip3/server.datavoid.in.ico",
     "slug": "hosting-service",
-    "status": "down",
+    "status": "up",
     "uptime": "95.14%",
-    "uptimeDay": "48.38%",
-    "uptimeWeek": "82.76%",
-    "uptimeMonth": "88.17%",
+    "uptimeDay": "47.64%",
+    "uptimeWeek": "82.65%",
+    "uptimeMonth": "88.15%",
     "uptimeYear": "94.00%",
     "time": 341,
-    "timeDay": 338,
-    "timeWeek": 309,
+    "timeDay": 339,
+    "timeWeek": 311,
     "timeMonth": 342,
     "timeYear": 320,
     "dailyMinutesDown": {
@@ -384,7 +384,7 @@
       "2026-12-20": 493,
       "2026-12-21": 501,
       "2026-12-22": 738,
-      "2026-12-23": 5
+      "2026-12-23": 16
     }
   },
   {
@@ -516,9 +516,9 @@
     "slug": "scam-checker",
     "status": "down",
     "uptime": "94.14%",
-    "uptimeDay": "48.62%",
-    "uptimeWeek": "78.77%",
-    "uptimeMonth": "77.30%",
+    "uptimeDay": "47.58%",
+    "uptimeWeek": "78.62%",
+    "uptimeMonth": "77.27%",
     "uptimeYear": "92.77%",
     "time": 327,
     "timeDay": 380,
@@ -606,7 +606,7 @@
       "2026-12-20": 686,
       "2026-12-21": 443,
       "2026-12-22": 736,
-      "2026-12-23": 3
+      "2026-12-23": 18
     }
   },
   {
@@ -614,15 +614,15 @@
     "url": "https://affiliate.datavoid.in",
     "icon": "https://icons.duckduckgo.com/ip3/affiliate.datavoid.in.ico",
     "slug": "affiliate-login",
-    "status": "down",
+    "status": "up",
     "uptime": "94.57%",
-    "uptimeDay": "48.66%",
-    "uptimeWeek": "81.47%",
-    "uptimeMonth": "84.85%",
+    "uptimeDay": "47.80%",
+    "uptimeWeek": "81.34%",
+    "uptimeMonth": "84.86%",
     "uptimeYear": "93.30%",
     "time": 340,
-    "timeDay": 339,
-    "timeWeek": 374,
+    "timeDay": 333,
+    "timeWeek": 369,
     "timeMonth": 335,
     "timeYear": 320,
     "dailyMinutesDown": {
@@ -700,7 +700,7 @@
       "2026-12-20": 686,
       "2026-12-21": 443,
       "2026-12-22": 736,
-      "2026-12-23": 3
+      "2026-12-23": 15
     }
   },
   {

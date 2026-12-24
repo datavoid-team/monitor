@@ -1,7 +1,7 @@
 url: https://survey.datavoid.in
-status: up
-code: 200
-responseTime: 301
-lastUpdated: 2026-12-24T09:27:33.697Z
+status: down
+code: 429
+responseTime: 375
+lastUpdated: 2026-12-24T16:46:18.093Z
 startTime: 2025-09-28T21:31:18.932Z
 generator: Upptime <https://github.com/upptime/upptime>
